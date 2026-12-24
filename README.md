@@ -1,12 +1,25 @@
+<div align="center">
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Saifullah75190&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Saifullah75190&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Saifullah75190&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<a href="https://polytechnicstrangers.bd">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1200&color=10B981&center=true&vCenter=true&width=680&lines=Md+Abdur+Rahman+Saifullah;Full-Stack+Web+%26+Android+Engineer;Building+Fast%2C+Privacy-First+Products+in+Bangladesh" alt="Typing SVG" />
+</a>
+
+<p align="center">
+  <a href="https://polytechnicstrangers.bd">
+    <img src="https://img.shields.io/badge/Live_Flagship-polytechnicstrangers.bd-10B981?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+  <img src="https://img.shields.io/badge/Focus-E2E_Web_%26_Android-111827?style=for-the-badge&logo=shield&logoColor=10B981" />
+  <img src="https://img.shields.io/badge/Location-Bangladesh-111827?style=for-the-badge&logo=openstreetmap&logoColor=10B981" />
+</p>
+
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Saifullah75190&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+```ts
+const saifullah = {
+  role: "Full-Stack Web & Android Builder",
+  focus: ["60fps Studio UI", "Real-Time Systems (WebRTC / WebSockets)", "Privacy-First E2E Apps"],
+  currentlyBuilding: "Polytechnic Strangers (polytechnicstrangers.bd)",
+  engineeringBar: "Zero bloat · Offline-first · Production-hardened"
+};
