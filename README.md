@@ -54,28 +54,38 @@ export const engineer = {
 
 ### Tech Matrix
 
-<div align="center">
-  <img src="https://www.google.com/search?q=https://skillicons.dev/icons%3Fi%3Dts,js,kotlin,c,cpp,py,react,vite,tailwind,nodejs,express,androidstudio,linux,nginx,cloudflare,git,githubactions%26theme%3Ddark%26perline%3D9" alt="Tech Stack Icons" />
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=10B981" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Kotlin-0D1117?style=for-the-badge&logo=kotlin&logoColor=7F52FF" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/C%20%2F%20C%2B%2B-0D1117?style=for-the-badge&logo=cplusplus&logoColor=10B981" alt="C/C++" />
+  <img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
+  <br/>
+  <img src="https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Vite-0D1117?style=for-the-badge&logo=vite&logoColor=646CFF" alt="Vite" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-0D1117?style=for-the-badge&logo=tailwindcss&logoColor=38B2AC" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Node.js-0D1117?style=for-the-badge&logo=nodedotjs&logoColor=10B981" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Socket.io-0D1117?style=for-the-badge&logo=socketdotio&logoColor=FFFFFF" alt="Socket.io" />
+  <img src="https://img.shields.io/badge/WebRTC-0D1117?style=for-the-badge&logo=webrtc&logoColor=10B981" alt="WebRTC" />
+  <br/>
+  <img src="https://img.shields.io/badge/Jetpack_Compose-0D1117?style=for-the-badge&logo=jetpackcompose&logoColor=4285F4" alt="Jetpack Compose" />
+  <img src="https://img.shields.io/badge/Ubuntu_VPS-0D1117?style=for-the-badge&logo=ubuntu&logoColor=E95420" alt="Ubuntu VPS" />
+  <img src="https://img.shields.io/badge/Nginx-0D1117?style=for-the-badge&logo=nginx&logoColor=10B981" alt="Nginx" />
+  <img src="https://img.shields.io/badge/Cloudflare-0D1117?style=for-the-badge&logo=cloudflare&logoColor=F38020" alt="Cloudflare" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-0D1117?style=for-the-badge&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" />
+</p>
 
-### Live Contribution Telemetry &amp; Snake
+### Live Contribution Snake &amp; Pulse
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/Saifullahx190/Saifullahx190/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
 </div>
 
-<div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Saifullahx190&bg_color=0d1117&color=10b981&line=10b981&point=f8fafc&area=true&area_color=10b981&hide_border=true&custom_title=Saifullahx190%20%E2%80%94%2031-Day%20Commit%20Pulse" alt="Activity Graph" />
-</div>
-
-<div align="center">
-  <img height="170" src="https://www.google.com/search?q=https://github-readme-stats.vercel.app/api%3Fusername%3DSaifullahx190%26show_icons%3Dtrue%26bg_color%3D0d1117%26title_color%3D10b981%26icon_color%3D10b981%26text_color%3De5e7eb%26border_color%3D1f2937" alt="GitHub Stats" />
-  <img height="170" src="https://www.google.com/search?q=https://github-readme-stats.vercel.app/api/top-langs/%3Fusername%3DSaifullahx190%26layout%3Dcompact%26bg_color%3D0d1117%26title_color%3D10b981%26text_color%3De5e7eb%26border_color%3D1f2937" alt="Top Languages" />
-</div>
-
-<div align="center">
-  <img src="https://www.google.com/search?q=https://streak-stats.demolab.com%3Fuser%3DSaifullahx190%26theme%3Ddark%26background%3D0d1117%26border%3D1f2937%26ring%3D10b981%26fire%3D10b981%26currStreakLabel%3D10b981%26sideNums%3De5e7eb%26currStreakNum%3Df8fafc%26dates%3D9ca3af" alt="GitHub Streak" />
-</div>
+<p align="center">
+  <img src="https://img.shields.io/github/followers/Saifullahx190?label=FOLLOWERS&style=for-the-badge&color=10B981&labelColor=0D1117&logo=github" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/Saifullahx190?affiliations=OWNER&label=STARS&style=for-the-badge&color=10B981&labelColor=0D1117&logo=github" alt="Stars" />
+  <img src="https://img.shields.io/badge/POLYTECHNIC_STRANGERS-V7.0_LIVE-10B981?style=for-the-badge&labelColor=0D1117&logo=statuspage&logoColor=10B981" alt="Live Status" />
+</p>
 
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:064e3b,100:10b981&height=100&section=footer" alt="Footer Wave" />
